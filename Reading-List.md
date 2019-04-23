@@ -8,3 +8,4 @@ https://www.linkedin.com/pulse/25-techniques-javascript-performance-optimization
 https://developers.google.com/closure/compiler/docs/api-tutorial3  
 https://github.com/emscripten-core/emscripten/issues/2427  
 https://forums.swift.org/t/best-way-to-call-a-swift-function-from-c/9829  
+https://developers.google.com/closure/?csw=1  
