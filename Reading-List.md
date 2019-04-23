@@ -10,3 +10,5 @@ https://github.com/emscripten-core/emscripten/issues/2427
 https://forums.swift.org/t/best-way-to-call-a-swift-function-from-c/9829  
 https://developers.google.com/closure/?csw=1  
 https://www.mikeash.com/pyblog/friday-qa-2014-08-15-swift-name-mangling.html  
+https://medium.com/@slavapestov/the-secret-life-of-types-in-swift-ff83c3c000a5  
+https://medium.com/@slavapestov/how-to-talk-to-your-kids-about-sil-type-use-6b45f7595f43  
